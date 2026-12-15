@@ -77,7 +77,7 @@ Gallnbrunn;Flurnamen;47.97892;13.51863;Gallabrunn;
 Wasenhaus;Abdecker;47.98082;14.242117;;https://doris.ooe.gv.at/themen/geschichte/hofnamenreport.aspx?hn_nr=91910
 Schedlgut;Indizort;47.9850958;14.33299931;Ort mit topographischen oder toponymischen Hinweisen auf eine Richtstätte im näheren Umfeld, jedoch ohne urkundlichen Nachweis.;
 Galgen;Richtstatt;47.96036;14.01686;auf der freien Heide zu Pettenbach, genauer Standort noch unbekannt;
-Gallaberg;Flurnamen;47.9893;13.60661;Galgenberg (Gallaberg) scheint erstmals in einer Urkunde auf;https://www.lenzing.ooe.gv.at/Leben_in_Lenzing/Gemeinde_Info/Gemeinde/Chronologie?utm_source=chatgpt.com
+Gallaberg;Flurnamen;47.9893;13.60661;Galgenberg (Gallaberg) scheint erstmals in einer Urkunde auf;https://www.lenzing.ooe.gv.at/Leben_in_Lenzing/Gemeinde_Info/Gemeinde/Chronologie?utm
 Raabner;Indizort;47.989922;14.183612;Ort mit topographischen oder toponymischen Hinweisen auf eine Richtstätte im näheren Umfeld, jedoch ohne urkundlichen Nachweis.;
 Gallnbergergütl;Galgenhaus;47.99014;13.61568;;
 Kranaweter;Indizort;47.990629;14.298946;Ort mit topographischen oder toponymischen Hinweisen auf eine Richtstätte im näheren Umfeld, jedoch ohne urkundlichen Nachweis.;
@@ -440,7 +440,7 @@ Schedlhammergut;Indizort;48.349334;13.7395038;Ort mit topographischen oder topon
 Pranger Bad Zell;Pranger;48.34987;14.669471;Prangersäule am Marktplatz aus dem Jahr 1574. Auf der Säule stehend eine Statue in Ritterrüstung, Schwert und Schild (darauf das Wappen der Jörger von Tollet) – das einzig erhaltene Prangermandl Oberösterreichs.;https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Bad_Zell
 Richtstätte Linz;Richtstatt;48.305921;14.2866;Richtstätte und Pranger am Linzer Hauptplatz;
 Galgen;Richtstatt;48.3062;14.350504;in der Nähe des Stettenhofes, LG Riedmark-Steyregg;
-Hochgericht Eferding;Richtstatt;48.31072;13.99402;JL – Josephinische Landesaufnahme (1775–1777);https://maps.arcanum.com/de/map/europe-18century-firstsurvey/?bbox=1557013.201636792%2C6157939.08684802%2C1559194.0456000532%2C6158797.809087661&map-list=1&layers=163%2C165
+Hochgericht Eferding;Richtstatt;48.31072;13.99402;JL – Josephinische Landesaufnahme (1775–1777), Anno;Hinzenbach
 Galgenbichl;Flurnamen;48.35283;14.67585;bereits 1391 in einem Regensburger Lehenskodex genannt (FK);
 Dreifaltigkeitskapelle beim Galgenbühel;Kleindenkmal;48.35333;14.677876;Spätbarocke Kapelle aus 1800 mit Wandmalereien und Heiligenfiguren hll. Sebastian und Leonhart(?);https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Bad_Zell
 Wasenmeister Andorf;Abdecker;48.35391;13.568909;Wasenmeisterhaus;https://doris.ooe.gv.at/themen/geschichte/hofnamenreport.aspx?hn_nr=48993
@@ -735,3 +735,6 @@ Galgenberg;Flurnamen; 47.369584; 15.074952;;https://www.gehlebt.at/vom-galgen-zu
 Köpfangerlkreuz;Kleindenkmal; 47.2329; 15.64191;;
 Gerichtsplatz;Richtstatt; 48.22498; 13.44584;Gerichtsplatz bei Bankham, vermutlich mit Galgen und Rad. Genaue Lage unbekannt;https://www.ooegeschichte.at/ausstellungen/der-hausruck-als-grenze/grenzbeschreibungen/grenzkarten
 Richtplatz;Richtstatt; 48.184882; 13.63924;am 19.1.1633 wurden hier 3 Rebellengeköpft und 3 gehängt;https://anno.onb.ac.at/cgi-content/anno?aid=ivz&datum=19321019&query=%22Haag%201633%22~50&ref=anno-search&seite=29&
+Kreuz am Galgenkogel;Richtstatt; 48.041859; 15.141412;ehemalige Richtstätte des Neuschlosses Purgstall, JL;https://www.marterl.at/suche/detail?cHash=add712404b9b4ef76a3aced552dc4993&oid=12980&utm
+Weiberau Hochgericht;Richtstatt; 48.1834; 13.716311;in der Hofau, 1626 & 1632;
+Ganglfeld;Flurnamen; 48.31111; 13.990400;FK, Nähe Hochgericht Eferding;
